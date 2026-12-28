@@ -103,4 +103,4 @@ Naim Toolkit is in active development. Follow the project page for updates:
 
 ---
 
-Made by [nrnaim.com](https://www.nrnaim.com)
+Made by [Naim Rahman](https://www.nrnaim.com)
